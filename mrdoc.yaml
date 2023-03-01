@@ -1,0 +1,179 @@
+project_desc: '### 概述
+
+
+  Cube Web 是基于 Ant Design Pro of Vue 开发的一个企业级中后台管理系统，其中已经集成了用户授权、菜单管理等常用功能，提供了超过30个组件供你使用，同时支持自定义皮肤设置，结合代码生成器可以让你快速搭建一套企业级应用。
+
+
+  ### 开发工具
+
+
+  [vue cli: 3.3.0](https://cli.vuejs.org/zh/)
+
+
+  ### 框架
+
+
+  [vue: 2.6.14](https://cn.vuejs.org/v2/guide/)
+
+
+  ### UI 组件库
+
+
+  [Ant Design of Vue: 1.7.8](https://next.antdv.com/components/overview-cn)
+
+
+  ### 插件
+
+
+  - 路由管理: [vue-router: 3.0.1](https://router.vuejs.org/zh/)
+
+  - 状态管理: [vuex: 3.1.0](https://vuex.vuejs.org/zh/)
+
+  - http 库: [axios: 0.18.0](http://www.axios-js.com/)
+
+  - css 预处理: [less: 3.9.0](https://less.bootcss.com/)
+
+  - 魔方组件库: [@tievd/cube-block: 2.4.8](http://125.71.201.11:9004/cube/cube-block)
+
+  - 头像裁剪组件: [vue-cropper: 0.5.4](https://github.com/xyxiao001/vue-cropper)
+
+
+  - Alipay AntV 数据可视化图表: [@antv/g2](https://antv.alipay.com/zh-cn/index.html)
+
+  - antv/g2 封装实现: [Viser-vue: 2.4.8](https://viserjs.github.io/docs.html#/viser/guide/installation)
+
+  '
+project_name: 魔方前端开发文档
+project_role: 0
+toc:
+- file: 更新日志.md
+  name: 更新日志
+- file: 快速开始.md
+  name: 快速开始
+- children:
+  - file: 配置文件介绍.md
+    name: 配置文件介绍
+  - file: 皮肤自定义.md
+    name: 皮肤自定义
+  - file: 页面布局.md
+    name: 页面布局
+  - file: 已有页面定制.md
+    name: 已有页面定制
+  - file: 字典缓存用法.md
+    name: 字典缓存用法
+  - file: 自定义首页.md
+    name: 自定义首页
+  - file: 下拉选项滚动错位的解决方法.md
+    name: 下拉选项滚动错位的解决方法
+  - file: 表单输入默认去掉前后空格.md
+    name: 表单输入默认去掉前后空格
+  file: 开发技巧.md
+  name: 开发技巧
+- children:
+  - children:
+    - file: CountDown 倒计时组件.md
+      name: CountDown 倒计时组件
+    - file: CubeSelectEnum 枚举选择器.md
+      name: CubeSelectEnum 枚举选择器
+    - file: JAreaLinkage 地区联动选择.md
+      name: JAreaLinkage 地区联动选择
+    - file: JCategorySelect 分类字典选择组件.md
+      name: JCategorySelect 分类字典选择组件
+    - file: JCheckbox 复选框组件.md
+      name: JCheckbox 复选框组件
+    - file: JCodeEditor 代码编辑器组件.md
+      name: JCodeEditor 代码编辑器组件
+    - file: JCron Cron编辑器组件.md
+      name: JCron Cron编辑器组件
+    - file: JDate 日期选择组件.md
+      name: JDate 日期选择组件
+    - file: JDictSelectTag 字典选择组件.md
+      name: JDictSelectTag 字典选择组件
+    - file: JEditableTable 可编辑表格组件.md
+      name: JEditableTable 可编辑表格组件
+    - file: JEditor 富文本编辑器组件.md
+      name: JEditor 富文本编辑器组件
+    - file: JEllipsis 字符串截取组件.md
+      name: JEllipsis 字符串截取组件
+    - file: JFilePop 文件上传弹窗组件.md
+      name: JFilePop 文件上传弹窗组件
+    - file: JFormContainer 表单容器组件.md
+      name: JFormContainer 表单容器组件
+    - file: JImageUpload 图片上传组件.md
+      name: JImageUpload 图片上传组件
+    - file: JImportModal 导入Modal组件.md
+      name: JImportModal 导入Modal组件
+    - file: JInput 输入框组件.md
+      name: JInput 输入框组件
+    - file: JInputPop 弹窗输入框组件.md
+      name: JInputPop 弹窗输入框组件
+    - file: JMarkdownEidtor markdown编辑器组件.md
+      name: JMarkdownEidtor markdown编辑器组件
+    - file: JModal Modal弹窗组件.md
+      name: JModal Modal弹窗组件
+    - file: JMultiSelectTag 字典选择(多选)组件.md
+      name: JMultiSelectTag 字典选择(多选)组件
+    - file: JPopup 表格弹窗选择组件.md
+      name: JPopup 表格弹窗选择组件
+    - file: JSearchSelectTag 字典选择(可搜索)组件.md
+      name: JSearchSelectTag 字典选择(可搜索)组件
+    - file: JSelectDepart 部门选择组件.md
+      name: JSelectDepart 部门选择组件
+    - file: JSelectMultiUser 用户选择(多选)组件.md
+      name: JSelectMultiUser 用户选择(多选)组件
+    - file: JSelectPosition 职务选择组件.md
+      name: JSelectPosition 职务选择组件
+    - file: JSelectRole 角色选择组件.md
+      name: JSelectRole 角色选择组件
+    - file: JSelectUserByDep 部门用户选择组件.md
+      name: JSelectUserByDep 部门用户选择组件
+    - file: JSuperQuery 高级查询组件.md
+      name: JSuperQuery 高级查询组件
+    - file: JTreeDict 分类字典树形下拉选择组件.md
+      name: JTreeDict 分类字典树形下拉选择组件
+    - file: JTreeSelect 树形下拉选择组件(异步加载).md
+      name: JTreeSelect 树形下拉选择组件(异步加载)
+    - file: JTreeTable 异形树形表格组件.md
+      name: JTreeTable 异形树形表格组件
+    - file: JUpload 上传组件.md
+      name: JUpload 上传组件
+    file: 普通组件.md
+    name: 普通组件
+  - children:
+    - file: api_manage.js.md
+      name: api_manage.js
+    - file: mixins_JEditableTableMixin.js.md
+      name: mixins_JEditableTableMixin.js
+    - file: mixins_JeecgListMixin.js.md
+      name: mixins_JeecgListMixin.js
+    - file: store_modules_app.js.md
+      name: store_modules_app.js
+    - file: store_modules_user.js.md
+      name: store_modules_user.js
+    - file: store_mutation-types.js.md
+      name: store_mutation-types.js
+    - file: utils_filter.js.md
+      name: utils_filter.js
+    - file: utils_validate.js.md
+      name: utils_validate.js
+    - file: utils_hasPermission.js.md
+      name: utils_hasPermission.js
+    - file: utils_util.js.md
+      name: utils_util.js
+    - file: utils_vueBus.js.md
+      name: utils_vueBus.js
+    - file: utils_packages_JDictSelectUtil.js.md
+      name: utils_packages_JDictSelectUtil.js
+    file: JS组件.md
+    name: JS组件
+  file: 魔方组件库.md
+  name: 魔方组件库
+- children:
+  - file: 上传组件.md
+    name: 上传组件
+  file: 魔方Plugins.md
+  name: 魔方Plugins
+- file: 目录结构.md
+  name: 目录结构
+- file: NPM私服.md
+  name: NPM私服
