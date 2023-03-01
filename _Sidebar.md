@@ -28,7 +28,7 @@
 
 ### 普通组件
 
-[CountDown倒计时组件](CountDown 倒计时组件)
+[倒计时组件 CountDown](CountDown)
 
 [CubeSelectEnum 枚举选择器](CubeSelectEnum 枚举选择器)
 
