@@ -120,7 +120,7 @@
 
 [utils/packages/JDictSelectUtil.js](utils/packages/JDictSelectUtil.js)
 
-# 魔法Plugins
+# 魔方Plugins
 
 [上传组件](上传组件)
 
