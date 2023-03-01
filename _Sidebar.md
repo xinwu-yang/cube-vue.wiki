@@ -28,71 +28,71 @@
 
 ### 普通组件
 
-[倒计时组件 CountDown](CountDown)
+[倒计时 CountDown](CountDown)
 
-[CubeSelectEnum 枚举选择器](CubeSelectEnum 枚举选择器)
+[枚举选择器 CubeSelectEnum](CubeSelectEnum)
 
-[JAreaLinkage 地区联动选择](JAreaLinkage 地区联动选择)
+[地区联动选择 JAreaLinkage](JAreaLinkage)
 
-[JCategorySelect 分类字典选择组件](JCategorySelect 分类字典选择组件)
+[分类字典选择 JCategorySelect](JCategorySelect)
 
-[JCheckbox 复选框组件](JCheckbox 复选框组件)
+[复选框 JCheckbox](JCheckbox)
 
-[JCodeEditor 代码编辑器组件](JCodeEditor 代码编辑器组件)
+[代码编辑器 JCodeEditor](JCodeEditor)
 
-[JCron Cron编辑器组件](JCron Cron编辑器组件)
+[Cron编辑器 JCron](JCron)
 
-[JDate 日期选择组件](JDate 日期选择组件)
+[日期选择 JDate](JDate)
 
-[JDictSelectTag 字典选择组件](JDictSelectTag 字典选择组件)
+[字典选择 JDictSelectTag](JDictSelectTag)
 
-[JEditableTable 可编辑表格组件](JEditableTable 可编辑表格组件)
+[字典选择(多选) JMultiSelectTag](JMultiSelectTag)
 
-[JEditor 富文本编辑器组件](JEditor 富文本编辑器组件)
+[字典选择(可搜索) JSearchSelectTag](JSearchSelectTag)
 
-[JEllipsis 字符串截取组件](JEllipsis 字符串截取组件)
+[可编辑表格 JEditableTable](JEditableTable)
 
-[JFilePop 文件上传弹窗组件](JFilePop 文件上传弹窗组件)
+[富文本编辑器 JEditor](JEditor)
 
-[JFormContainer 表单容器组件](JFormContainer 表单容器组件)
+[字符串截取 JEllipsis](JEllipsis)
 
-[JImageUpload 图片上传组件](JImageUpload 图片上传组件)
+[文件上传弹窗 JFilePop](JFilePop)
 
-[JImportModal 导入Modal组件](JImportModal 导入Modal组件)
+[表单容器 JFormContainer](JFormContainer)
 
-[JInput 输入框组件](JInput 输入框组件)
+[图片上传 JImageUpload](JImageUpload)
 
-[JInputPop 弹窗输入框组件](JInputPop 弹窗输入框组件)
+[导入Modal JImportModal](JImportModal)
 
-[JMarkdownEidtor markdown编辑器组件](JMarkdownEidtor markdown编辑器组件)
+[输入框 JInput](JInput)
 
-[JModal Modal弹窗组件](JModal Modal弹窗组件)
+[弹窗输入框 JInputPop](JInputPop)
 
-[JMultiSelectTag 字典选择(多选)组件](JMultiSelectTag 字典选择(多选)组件)
+[Markdown编辑器 JMarkdownEidtor](JMarkdownEidtor)
 
-[JPopup 表格弹窗选择组件](JPopup 表格弹窗选择组件)
+[Modal弹窗 JModal](JModal)
 
-[JSearchSelectTag 字典选择(可搜索)组件](JSearchSelectTag 字典选择(可搜索)组件)
+[表格弹窗选择 JPopup](JPopup)
 
-[JSelectDepart 部门选择组件](JSelectDepart 部门选择组件)
+[部门选择器 JSelectDepart](JSelectDepart)
 
-[JSelectMultiUser 用户选择(多选)组件](JSelectMultiUser 用户选择(多选)组件)
+[部门用户选择器 JSelectUserByDep](JSelectUserByDep)
 
-[JSelectPosition 职务选择组件](JSelectPosition 职务选择组件)
+[用户选择器(多选) JSelectMultiUser](JSelectMultiUser)
 
-[JSelectRole 角色选择组件](JSelectRole 角色选择组件)
+[职务选择组件 JSelectPosition](JSelectPosition)
 
-[JSelectUserByDep 部门用户选择组件](JSelectUserByDep 部门用户选择组件)
+[角色选择组件 JSelectRole](JSelectRole)
 
-[JSuperQuery 高级查询组件](JSuperQuery 高级查询组件)
+[高级查询组件 JSuperQuery](JSuperQuery)
 
-[JTreeDict 分类字典树形下拉选择组件](JTreeDict 分类字典树形下拉选择组件)
+[分类字典树形下拉选择器 JTreeDict](JTreeDict)
 
-[JTreeSelect 树形下拉选择组件(异步加载)](JTreeSelect 树形下拉选择组件(异步加载))
+[树形下拉选择组件(异步加载) JTreeSelect](JTreeSelect)
 
-[JTreeTable 异形树形表格组件](JTreeTable 异形树形表格组件)
+[异形树形表格组件 JTreeTable](JTreeTable)
 
-[JUpload 上传组件](JUpload 上传组件)
+[上传组件 JUpload](JUpload)
 
 ### JS组件
 
